@@ -1,4 +1,4 @@
-# Hello, I'm Phyu Han 👋
+# Hello, I'm Phyu Han Thwe
 
 ☁️ **Aspiring Cloud & Infrastructure Engineer**  
 🌏 From Myanmar | Currently in Thailand  
@@ -45,12 +45,12 @@ I’m ready to learn fast and contribute as a junior engineer.*
 - Installed Docker on EC2 via automation
 - Deployed an Nginx custom web application using Docker containers
 - Configured security groups for HTTP (80) and SSH access (22)
+- Implemented infrastructure using Terraform Cloud VCS workflow
 
 ### 🔹 [AWS Core Infrastructure with CloudFormation](https://github.com/phyuhanthwe/aws-network-infra-with-cloudformation)
 **Technologies:** AWS, CloudFormation (YAML)  
 - Created a custom VPC with public and private subnets
 - Configured route tables, Internet Gateway, and security groups
-- Launched EC2 instances using Infrastructure as Code
 - Focused on networking fundamentals and security isolation
 
 ---
