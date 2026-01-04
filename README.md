@@ -10,7 +10,7 @@
 
 I am a **cloud-focused fresher** with hands-on experience building and managing **AWS infrastructure using Infrastructure as Code (IaC)**.  
 
-⭐ *I am focused on cloud infrastructure, automation, and continuous improvement.  
+*I am focused on cloud infrastructure, automation, and continuous improvement.  
 I’m ready to learn fast and contribute as a junior engineer.*
 
 ---
@@ -39,23 +39,19 @@ I’m ready to learn fast and contribute as a junior engineer.*
 
 ## ☁️ Selected Cloud & Infrastructure Projects
 
-### 🔹 Terraform EC2 Docker Nginx Web App
+### 🔹 [Terraform EC2 Docker Nginx Web App](https://github.com/phyuhanthwe/terraform-ec2-docker-infra)
 **Technologies:** Terraform, AWS VPC, EC2, Docker, Nginx, Linux 
-- Created a custom VPC with public subnets
-- Configured route tables, Internet Gateway, and security groups 
 - Provisioned an EC2 instance using Terraform
 - Installed Docker on EC2 via automation
 - Deployed an Nginx custom web application using Docker containers
 - Configured security groups for HTTP (80) and SSH access (22)
-You can see repositorie in [here.](https://github.com/phyuhanthwe/terraform-ec2-docker-infra)
 
-### 🔹 AWS Core Infrastructure with CloudFormation
+### 🔹 [AWS Core Infrastructure with CloudFormation](https://github.com/phyuhanthwe/aws-network-infra-with-cloudformation)
 **Technologies:** AWS, CloudFormation (YAML)  
 - Created a custom VPC with public and private subnets
 - Configured route tables, Internet Gateway, and security groups
 - Launched EC2 instances using Infrastructure as Code
 - Focused on networking fundamentals and security isolation
-You can see repositorie in [here.](https://github.com/phyuhanthwe/aws-network-infra-with-cloudformation)
 
 ---
 
