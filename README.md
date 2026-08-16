@@ -1,179 +1,48 @@
-# Phyu Han Thwe Portfolio
+<h2 align="center">Hello, I'm Phyu Han Thwe</h2>
 
-Infrastructure-focused portfolio website for **Phyu Han Thwe**, an entry-level DevOps / Cloud Engineer based in Bangkok, Thailand.
+<p align="center">
+Junior DevOps / Cloud Engineer | AWS | Terraform | Docker | CI/CD | Linux
+</p>
 
-The site is intended for GitHub Pages at:
+---
 
-https://phyuhanthwe.github.io
+### 👨‍💻 About Me
 
-## Purpose
+- I'm a final-year IT student based in Bangkok, Thailand
+- I'm focused on DevOps, cloud infrastructure, automation, and platform engineering
+- I build hands-on projects with AWS, Terraform, Docker, GitHub Actions, Linux, Python, and SQL
+- I have internship experience in DevOps/backend engineering, data engineering, and API development
+- I'm currently learning Kubernetes, Ansible, and AWS Solutions Architect topics
 
-This portfolio is designed to show practical proof of cloud, DevOps, infrastructure, and data engineering work. It should stay simple, readable, and evidence-first rather than animation-heavy.
+---
 
-Core sections:
+### 🛠️ Tech Stack
 
-- Hero summary with contact and resume links
-- Technical skills for cloud, IaC, CI/CD, Linux, scripting, and data systems
-- Featured infrastructure/data projects with architecture diagrams and repository links
-- Internship and work experience timeline
-- Certification image cards with verification links
-- Contact links
+**Cloud:** AWS EC2, VPC, IAM, S3, CloudWatch  
+**Infrastructure as Code:** Terraform, Terraform Cloud, CloudFormation basics  
+**Containers & CI/CD:** Docker, Docker Compose, GitHub Actions, GitLab CI  
+**Systems:** Linux, Bash, Nginx, Git  
+**Programming:** Python, SQL, Go basics  
+**Databases & Data:** PostgreSQL, MySQL, MongoDB, Cassandra, Hadoop, BigQuery  
 
-## Featured Projects
+---
 
-### End-to-End DevOps Pipeline on AWS
+### 🚀 Featured Projects
 
-Repository: https://github.com/phyuhanthwe/devops-aws-terraform-cicd-pipeline
+**End-to-End DevOps Pipeline on AWS**  
+Terraform, GitHub Actions, Docker, AWS EC2/VPC, PostgreSQL, Linux  
+[github.com/phyuhanthwe/devops-aws-terraform-cicd-pipeline](https://github.com/phyuhanthwe/devops-aws-terraform-cicd-pipeline)
 
-Focus:
+**Terraform EC2 Docker Infrastructure**  
+Terraform, AWS EC2, VPC, Docker, Nginx, Linux  
+[github.com/phyuhanthwe/terraform-ec2-docker-infra](https://github.com/phyuhanthwe/terraform-ec2-docker-infra)
 
-- GitHub Actions CI/CD
-- Terraform-managed AWS infrastructure
-- EC2, VPC, security groups, and OIDC authentication
-- Docker image build and deployment
-- PostgreSQL-backed application deployment
+**DataTalks Data Engineering Zoomcamp**  
+Docker, PostgreSQL, Terraform, GCS, BigQuery, Python  
+[github.com/phyuhanthwe/datatalks_de_zoomcamp](https://github.com/phyuhanthwe/datatalks_de_zoomcamp)
 
-### Containerized Web App on AWS with Terraform
+---
 
-Repository: https://github.com/phyuhanthwe/terraform-ec2-docker-infra
+### 📫 Contact
 
-Focus:
-
-- Terraform provisioning for AWS VPC and EC2
-- Docker installation through server bootstrap scripts
-- Nginx container deployment
-- Security group and SSH/HTTP access control
-
-### DataTalks Data Engineering Zoomcamp
-
-Repository: https://github.com/phyuhanthwe/datatalks_de_zoomcamp
-
-Focus:
-
-- Docker and PostgreSQL ingestion
-- Workflow orchestration
-- Terraform on Google Cloud
-- Google Cloud Storage and BigQuery
-- Python data engineering exercises
-
-## Certifications
-
-Certification images should live in:
-
-```text
-assets/proof/
-```
-
-Current intended certification proof includes:
-
-- Data Analysis with Python
-- Big Data Platforms
-- DevOps with Docker
-- SQL Intermediate
-- Data Engineer Associate
-- Coursera Introduction to SQL
-- Cisco CCNA Introduction to Networks
-
-Useful verification links:
-
-- Data Analysis with Python: https://courses.mooc.fi/certificates/validate/wshbxzmg277eqyk
-- Big Data Platforms: https://certificates.mooc.fi/validate/s6giomvmdg
-- DevOps with Docker: https://courses.mooc.fi/certificates/validate/cbfpgk5vxbgqra8
-- DevOps with Docker: https://courses.mooc.fi/certificates/validate/v4q4u9g5r8b4r53
-- HackerRank SQL Intermediate: https://www.hackerrank.com/certificates/af0b7f3280ce
-- DataCamp Data Engineer Associate: https://www.datacamp.com/certificate/DEA0011876077341
-- Coursera Introduction to SQL: https://www.coursera.org/account/accomplishments/certificate/Z5RE4EGVP8EN
-
-## Expected File Structure
-
-```text
-.
-├── README.md
-├── index.html
-└── assets/
-    ├── profile.jpg
-    ├── projects/
-    │   ├── devops-aws-terraform-cicd-infra.png
-    │   └── terraform-ec2-docker-architecture.png
-    ├── proof/
-    │   ├── certificate-data-analyst.png
-    │   ├── certificate-big-data-platforms-24.png
-    │   ├── docker_basic.png
-    │   ├── hackerank-sql-intermediate.png
-    │   ├── de-associate.png
-    │   ├── coursera-intro-to-sql.png
-    │   └── cisco-ccna-introduction-to-networks.jpeg
-    └── resume/
-        └── phyuhan-thwe-devops-cloud-resume.pdf
-```
-
-## Local Testing
-
-Start a local static server:
-
-```bash
-python3 -m http.server 8000
-```
-
-Open:
-
-```text
-http://127.0.0.1:8000/
-```
-
-Check whether the server is running:
-
-```bash
-curl -I http://127.0.0.1:8000/
-```
-
-Expected response includes:
-
-```text
-HTTP/1.0 200 OK
-```
-
-Check what is using port 8000:
-
-```bash
-lsof -i :8000
-```
-
-or:
-
-```bash
-ss -ltnp | grep :8000
-```
-
-Stop the local server:
-
-```bash
-kill <PID>
-```
-
-Use force only if needed:
-
-```bash
-kill -9 <PID>
-```
-
-## GitHub Pages
-
-For a user site, the repository should be named:
-
-```text
-phyuhanthwe.github.io
-```
-
-GitHub Pages will serve `index.html` from the default branch root.
-
-After pushing changes, visit:
-
-```text
-https://phyuhanthwe.github.io
-```
-
-## Contact
-
-- GitHub: https://github.com/phyuhanthwe
-- LinkedIn: https://www.linkedin.com/in/phyuhanthwe/
+**LinkedIn:** [linkedin.com/in/phyuhanthwe](https://www.linkedin.com/in/phyuhanthwe/)  
